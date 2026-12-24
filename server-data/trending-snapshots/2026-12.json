@@ -13,6 +13,12 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "0xbiel/armGT",
+      "stars": 50,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
+    },
+    {
       "repo_full_name": "0xDanielLopez/TweetFeed",
       "stars": 705,
       "captured_at": "2026-12-12T00:00:00.000Z",
@@ -64,6 +70,12 @@
       "repo_full_name": "0xRadikal/Free-Telegram-Proxy",
       "stars": 296,
       "captured_at": "2026-12-20T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
+      "repo_full_name": "0xRadikal/Free-v2ray-Configs",
+      "stars": 1033,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Python"
     },
     {
@@ -379,6 +391,12 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 7976,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "AdamGhawanmeh/remarkable-linux",
       "stars": 18,
       "captured_at": "2026-12-08T00:00:00.000Z",
@@ -479,6 +497,12 @@
       "stars": 29,
       "captured_at": "2026-12-08T00:00:00.000Z",
       "language": "Java"
+    },
+    {
+      "repo_full_name": "aheck/dukebuilder",
+      "stars": 10,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
     },
     {
       "repo_full_name": "ahmed-bhs/doctrine-doctor",
@@ -805,6 +829,12 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "Alishahryar1/free-claude-code",
+      "stars": 81815,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "allenguarnes/droiduin",
       "stars": 24,
       "captured_at": "2026-12-18T00:00:00.000Z",
@@ -1039,9 +1069,27 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "anefzaoui/misterdownloadmanager",
+      "stars": 26897,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
+      "repo_full_name": "anlyetim/pebble-shell",
+      "stars": 40,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
+    },
+    {
       "repo_full_name": "anomalyco/blood",
       "stars": 5223,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "C"
+    },
+    {
+      "repo_full_name": "anomalyco/blood",
+      "stars": 8277,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "C"
     },
     {
@@ -1078,6 +1126,12 @@
       "repo_full_name": "anomalyco/opencode",
       "stars": 235468,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
+      "repo_full_name": "anomalyco/opencode",
+      "stars": 235804,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Rust"
     },
     {
@@ -1141,6 +1195,12 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "anomalyco/rune",
+      "stars": 14338,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
       "repo_full_name": "anshpay/simbox",
       "stars": 3542,
       "captured_at": "2026-12-16T00:00:00.000Z",
@@ -1177,6 +1237,12 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "anthropics/rattle",
+      "stars": 32672,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
       "repo_full_name": "antiwork/gumroad",
       "stars": 10270,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -1192,6 +1258,12 @@
       "repo_full_name": "antiwork/gumroad",
       "stars": 10307,
       "captured_at": "2026-12-15T00:00:00.000Z",
+      "language": "Ruby"
+    },
+    {
+      "repo_full_name": "antiwork/gumroad",
+      "stars": 10334,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Ruby"
     },
     {
@@ -1603,6 +1675,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "azakhary/humanoit",
+      "stars": 7383,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "AzlmZ-del/Kazumi-Plus-Rules",
       "stars": 60,
       "captured_at": "2026-12-14T00:00:00.000Z",
@@ -1637,6 +1715,12 @@
       "stars": 6076,
       "captured_at": "2026-12-17T00:00:00.000Z",
       "language": "C#"
+    },
+    {
+      "repo_full_name": "azurer0xy/SIM-steam-inventory-manager",
+      "stars": 17,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
     },
     {
       "repo_full_name": "b-editor/beutl",
@@ -1777,6 +1861,12 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "BerriAI/litellm",
+      "stars": 65656,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "besu-eth/besu",
       "stars": 1876,
       "captured_at": "2026-12-15T00:00:00.000Z",
@@ -1909,6 +1999,12 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "BitterSecurity/Decepticon",
+      "stars": 23366,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "bitwarden/clients",
       "stars": 14447,
       "captured_at": "2026-12-15T00:00:00.000Z",
@@ -1987,6 +2083,12 @@
       "language": "C++"
     },
     {
+      "repo_full_name": "bonigarcia/dualsub",
+      "stars": 218,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Java"
+    },
+    {
       "repo_full_name": "borestad/firehol-mirror",
       "stars": 46,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -2003,6 +2105,12 @@
       "stars": 46,
       "captured_at": "2026-12-19T00:00:00.000Z",
       "language": null
+    },
+    {
+      "repo_full_name": "Botchan-21/portify",
+      "stars": 17,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
     },
     {
       "repo_full_name": "box/box-content-preview",
@@ -2101,6 +2209,12 @@
       "language": "Java"
     },
     {
+      "repo_full_name": "BytePioneer-AI/codex-host",
+      "stars": 4391,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "ByteYellow/AgentProvenance",
       "stars": 68,
       "captured_at": "2026-12-10T00:00:00.000Z",
@@ -2135,6 +2249,12 @@
       "stars": 20,
       "captured_at": "2026-12-15T00:00:00.000Z",
       "language": "PHP"
+    },
+    {
+      "repo_full_name": "CadeEvs/FrostyToolsuite",
+      "stars": 830,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C#"
     },
     {
       "repo_full_name": "caglaryalcin/lockstep",
@@ -2341,6 +2461,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "career-ops-hq/career-ops",
+      "stars": 90391,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "cassandrasable/solara-executor",
       "stars": 83,
       "captured_at": "2026-12-08T00:00:00.000Z",
@@ -2374,6 +2500,12 @@
       "repo_full_name": "cbusifabcap/daily_free_vpn",
       "stars": 508,
       "captured_at": "2026-12-12T00:00:00.000Z",
+      "language": null
+    },
+    {
+      "repo_full_name": "cbusifabcap/daily_free_vpn",
+      "stars": 552,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": null
     },
     {
@@ -2545,6 +2677,12 @@
       "language": "TypeScript"
     },
     {
+      "repo_full_name": "cheaper-inference/OmniRoute",
+      "stars": 96008,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "Chemaclass/agnostic-ai",
       "stars": 32,
       "captured_at": "2026-12-04T00:00:00.000Z",
@@ -2689,6 +2827,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "clacky-ai/openclacky",
+      "stars": 1220,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Ruby"
+    },
+    {
       "repo_full_name": "claude89757/free_https_proxies",
       "stars": 37,
       "captured_at": "2026-12-21T00:00:00.000Z",
@@ -2711,6 +2855,12 @@
       "stars": 51584,
       "captured_at": "2026-12-14T00:00:00.000Z",
       "language": "C++"
+    },
+    {
+      "repo_full_name": "ClickHouse/loom",
+      "stars": 396,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
     },
     {
       "repo_full_name": "ClientXCMS/ClientXCMS",
@@ -2789,6 +2939,12 @@
       "stars": 22,
       "captured_at": "2026-12-17T00:00:00.000Z",
       "language": "Rust"
+    },
+    {
+      "repo_full_name": "colmap/colmap",
+      "stars": 13534,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
     },
     {
       "repo_full_name": "ColorlibHQ/unapp",
@@ -2947,6 +3103,12 @@
       "language": "PHP"
     },
     {
+      "repo_full_name": "coollabsio/coolify",
+      "stars": 68637,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "PHP"
+    },
+    {
       "repo_full_name": "copper-project/copper-rs",
       "stars": 1575,
       "captured_at": "2026-12-16T00:00:00.000Z",
@@ -3013,10 +3175,22 @@
       "language": "Ruby"
     },
     {
+      "repo_full_name": "CrossGL/crosstl",
+      "stars": 2620,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "Crowd-Volt/frostline",
       "stars": 26,
       "captured_at": "2026-12-23T00:00:00.000Z",
       "language": "Python"
+    },
+    {
+      "repo_full_name": "csa-admin-org/csa-admin",
+      "stars": 83,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Ruby"
     },
     {
       "repo_full_name": "cskwork/supertutor-skill",
@@ -3217,6 +3391,12 @@
       "language": "Java"
     },
     {
+      "repo_full_name": "DataflareApp/dataflare",
+      "stars": 620,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "datagouv/apistration",
       "stars": 14,
       "captured_at": "2026-12-11T00:00:00.000Z",
@@ -3256,6 +3436,12 @@
       "repo_full_name": "DavidObando/gsharp",
       "stars": 624,
       "captured_at": "2026-12-04T00:00:00.000Z",
+      "language": "C#"
+    },
+    {
+      "repo_full_name": "davidxuang/FluentIcons",
+      "stars": 227,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "C#"
     },
     {
@@ -3421,6 +3607,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "DeadInternetStudios/100x-engineer-skill",
+      "stars": 9478,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "decidim/decidim",
       "stars": 1873,
       "captured_at": "2026-12-17T00:00:00.000Z",
@@ -3550,6 +3742,12 @@
       "repo_full_name": "deepseek-ai/deepseek-harness",
       "stars": 299045,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
+      "repo_full_name": "deepseek-ai/deepseek-harness",
+      "stars": 299617,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "TypeScript"
     },
     {
@@ -3689,6 +3887,18 @@
       "stars": 42,
       "captured_at": "2026-12-04T00:00:00.000Z",
       "language": null
+    },
+    {
+      "repo_full_name": "dev-five-git/devup-ui",
+      "stars": 365,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
+      "repo_full_name": "devall96/SlateCompanion",
+      "stars": 12,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C#"
     },
     {
       "repo_full_name": "devantler-tech/platform",
@@ -3907,6 +4117,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "DietrichGebert/ponytail",
+      "stars": 219066,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "Digiex/Silverdash360",
       "stars": 12,
       "captured_at": "2026-12-22T00:00:00.000Z",
@@ -3970,6 +4186,12 @@
       "repo_full_name": "discourse/discourse",
       "stars": 48219,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "Ruby"
+    },
+    {
+      "repo_full_name": "discourse/discourse",
+      "stars": 48218,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Ruby"
     },
     {
@@ -4039,6 +4261,12 @@
       "language": "C#"
     },
     {
+      "repo_full_name": "dotb1ue/rapfi",
+      "stars": 324,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
+    },
+    {
       "repo_full_name": "dotenv-linter/dotenv-linter",
       "stars": 2121,
       "captured_at": "2026-12-14T00:00:00.000Z",
@@ -4067,6 +4295,12 @@
       "stars": 30,
       "captured_at": "2026-12-12T00:00:00.000Z",
       "language": "C#"
+    },
+    {
+      "repo_full_name": "downthecrop/2009scape-mirror",
+      "stars": 13,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Java"
     },
     {
       "repo_full_name": "doyuli/sotto",
@@ -4231,6 +4465,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "stars": 101435,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "eclipse-jdt/eclipse.jdt.ui",
       "stars": 59,
       "captured_at": "2026-12-14T00:00:00.000Z",
@@ -4313,6 +4553,12 @@
       "stars": 7607,
       "captured_at": "2026-12-06T00:00:00.000Z",
       "language": "Go"
+    },
+    {
+      "repo_full_name": "EGroupware/egroupware",
+      "stars": 304,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "PHP"
     },
     {
       "repo_full_name": "EL4CTEO/fast-anything",
@@ -4475,6 +4721,12 @@
       "stars": 685,
       "captured_at": "2026-12-04T00:00:00.000Z",
       "language": "Java"
+    },
+    {
+      "repo_full_name": "elvisc06/antigravity-context-viewer",
+      "stars": 3725,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
     },
     {
       "repo_full_name": "EmanueleMinotto/crystal",
@@ -4669,6 +4921,12 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "erkamyaman/rust-anything",
+      "stars": 18224,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
       "repo_full_name": "erkamyaman/safe-anything",
       "stars": 1323,
       "captured_at": "2026-12-20T00:00:00.000Z",
@@ -4837,6 +5095,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "ersinkoc/phonebox",
+      "stars": 19500,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "eryx-org/eryx",
       "stars": 90,
       "captured_at": "2026-12-07T00:00:00.000Z",
@@ -4859,6 +5123,12 @@
       "stars": 10,
       "captured_at": "2026-12-15T00:00:00.000Z",
       "language": "C++"
+    },
+    {
+      "repo_full_name": "evilmartians/martian-explainer",
+      "stars": 279,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
     },
     {
       "repo_full_name": "EvotecIT/OfficeIMO",
@@ -4945,6 +5215,18 @@
       "language": "Java"
     },
     {
+      "repo_full_name": "Fanglei-Liu/Sash",
+      "stars": 82,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
+      "repo_full_name": "fastify/secure-json-parse",
+      "stars": 254,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "fastrepl/anarlog",
       "stars": 10066,
       "captured_at": "2026-12-04T00:00:00.000Z",
@@ -5005,6 +5287,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "FeRx-NLME/ferx-core",
+      "stars": 18,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
       "repo_full_name": "ffaker/ffaker",
       "stars": 1570,
       "captured_at": "2026-12-10T00:00:00.000Z",
@@ -5015,6 +5303,12 @@
       "stars": 20,
       "captured_at": "2026-12-21T00:00:00.000Z",
       "language": "C#"
+    },
+    {
+      "repo_full_name": "fhempy/fhempy",
+      "stars": 52,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
     },
     {
       "repo_full_name": "fhiltscher/awesome-ai-coding-sandboxes",
@@ -5083,6 +5377,12 @@
       "language": "C#"
     },
     {
+      "repo_full_name": "Fish-under-sea/Atoll",
+      "stars": 49,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
       "repo_full_name": "flamingo-stack/openframe-oss-lib",
       "stars": 870,
       "captured_at": "2026-12-15T00:00:00.000Z",
@@ -5092,6 +5392,18 @@
       "repo_full_name": "flarum-lang/german",
       "stars": 21,
       "captured_at": "2026-12-13T00:00:00.000Z",
+      "language": "PHP"
+    },
+    {
+      "repo_full_name": "flarum/flarum",
+      "stars": 16455,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "PHP"
+    },
+    {
+      "repo_full_name": "flarum/framework",
+      "stars": 6776,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "PHP"
     },
     {
@@ -5146,6 +5458,12 @@
       "repo_full_name": "floci-io/floci",
       "stars": 32681,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "Java"
+    },
+    {
+      "repo_full_name": "floci-io/floci",
+      "stars": 32689,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Java"
     },
     {
@@ -5581,6 +5899,18 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "Gathin23/cleanyourtv",
+      "stars": 66387,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
+      "repo_full_name": "Gaurav-Gosain/tuios",
+      "stars": 7037,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
       "repo_full_name": "gelenmedya/rustyfiles",
       "stars": 10236,
       "captured_at": "2026-12-14T00:00:00.000Z",
@@ -5695,6 +6025,12 @@
       "language": "Ruby"
     },
     {
+      "repo_full_name": "github/gh-aw",
+      "stars": 5888,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
       "repo_full_name": "github/memoize",
       "stars": 37,
       "captured_at": "2026-12-11T00:00:00.000Z",
@@ -5705,6 +6041,12 @@
       "stars": 1170,
       "captured_at": "2026-12-13T00:00:00.000Z",
       "language": "Rust"
+    },
+    {
+      "repo_full_name": "Gl0ttis/ps5-blu-point",
+      "stars": 240,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
     },
     {
       "repo_full_name": "Glade-tool/glade-mcp",
@@ -5759,6 +6101,18 @@
       "stars": 12,
       "captured_at": "2026-12-16T00:00:00.000Z",
       "language": "C#"
+    },
+    {
+      "repo_full_name": "goccy/wasmify",
+      "stars": 38,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
+      "repo_full_name": "gongo/turnip_formatter",
+      "stars": 35,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Ruby"
     },
     {
       "repo_full_name": "GooDAnDReaDY/dsh-subscriptions",
@@ -5905,6 +6259,12 @@
       "language": "C++"
     },
     {
+      "repo_full_name": "GulomovCreative/FetchIt",
+      "stars": 14,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "PHP"
+    },
+    {
       "repo_full_name": "GUYI-AI/gugu",
       "stars": 417,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -5920,6 +6280,12 @@
       "repo_full_name": "GUYI-AI/gugu",
       "stars": 523,
       "captured_at": "2026-12-22T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
+      "repo_full_name": "GUYI-AI/gugu",
+      "stars": 528,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "TypeScript"
     },
     {
@@ -6277,6 +6643,12 @@
       "language": "JavaScript"
     },
     {
+      "repo_full_name": "heydamir/unslop",
+      "stars": 33401,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "heygen-com/hyperframes",
       "stars": 94049,
       "captured_at": "2026-12-01T00:00:00.000Z",
@@ -6400,6 +6772,12 @@
       "repo_full_name": "heygen-com/hyperframes",
       "stars": 112495,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
+      "repo_full_name": "heygen-com/hyperframes",
+      "stars": 113167,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "TypeScript"
     },
     {
@@ -6547,6 +6925,12 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "hindsightai/hindsight",
+      "stars": 76164,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "historyforge/historyforge",
       "stars": 10,
       "captured_at": "2026-12-12T00:00:00.000Z",
@@ -6562,6 +6946,12 @@
       "repo_full_name": "hivecommons/hive",
       "stars": 100,
       "captured_at": "2026-12-07T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
+      "repo_full_name": "hivecommons/hive",
+      "stars": 107,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Go"
     },
     {
@@ -6670,6 +7060,12 @@
       "repo_full_name": "HKUDS/Game-Anything",
       "stars": 9091,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
+      "repo_full_name": "HKUDS/Game-Anything",
+      "stars": 9234,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "JavaScript"
     },
     {
@@ -6793,6 +7189,12 @@
       "language": "Ruby"
     },
     {
+      "repo_full_name": "Honest16888/GeZi-Android",
+      "stars": 52,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C#"
+    },
+    {
       "repo_full_name": "honeydbio/honeydb-python",
       "stars": 16,
       "captured_at": "2026-12-22T00:00:00.000Z",
@@ -6859,6 +7261,12 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "horizon-rust/horizon",
+      "stars": 15993,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
       "repo_full_name": "hproxy-com/free-proxy-list",
       "stars": 111,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -6907,6 +7315,12 @@
       "language": "C#"
     },
     {
+      "repo_full_name": "hthoene/open-bukkit-layer",
+      "stars": 18,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Java"
+    },
+    {
       "repo_full_name": "html2rss/html2rss",
       "stars": 172,
       "captured_at": "2026-12-13T00:00:00.000Z",
@@ -6923,6 +7337,12 @@
       "stars": 1140,
       "captured_at": "2026-12-20T00:00:00.000Z",
       "language": "C#"
+    },
+    {
+      "repo_full_name": "huaweicloud/huaweicloud-sdk-java-v3",
+      "stars": 140,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Java"
     },
     {
       "repo_full_name": "huggingface/hf-discover",
@@ -7105,6 +7525,12 @@
       "language": "Ruby"
     },
     {
+      "repo_full_name": "ietf-tools/relaton-data-rfcs",
+      "stars": 9,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Ruby"
+    },
+    {
       "repo_full_name": "igareck/vpn-configs-for-russia",
       "stars": 9976,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -7156,6 +7582,12 @@
       "repo_full_name": "IlyaChichkov/RIMAPI",
       "stars": 31,
       "captured_at": "2026-12-11T00:00:00.000Z",
+      "language": "C#"
+    },
+    {
+      "repo_full_name": "imartincei/CalcpadCE",
+      "stars": 130,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "C#"
     },
     {
@@ -7234,6 +7666,12 @@
       "repo_full_name": "Imbad0202/academic-research-skills",
       "stars": 61561,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
+      "repo_full_name": "Imbad0202/academic-research-skills",
+      "stars": 61681,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Python"
     },
     {
@@ -7339,6 +7777,12 @@
       "language": "PHP"
     },
     {
+      "repo_full_name": "Intermesh/groupoffice",
+      "stars": 291,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "PHP"
+    },
+    {
       "repo_full_name": "invaliduser231/Vinto-Music",
       "stars": 30,
       "captured_at": "2026-12-16T00:00:00.000Z",
@@ -7402,6 +7846,12 @@
       "repo_full_name": "israel2176/win.apk",
       "stars": 39,
       "captured_at": "2026-12-01T00:00:00.000Z",
+      "language": "Java"
+    },
+    {
+      "repo_full_name": "iterate-ch/rococoa",
+      "stars": 88,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Java"
     },
     {
@@ -7687,6 +8137,12 @@
       "language": "TypeScript"
     },
     {
+      "repo_full_name": "JohannesKaufmann/html-to-markdown",
+      "stars": 3869,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
       "repo_full_name": "johannschopplich/tokenx",
       "stars": 191,
       "captured_at": "2026-12-07T00:00:00.000Z",
@@ -7735,6 +8191,12 @@
       "language": "C"
     },
     {
+      "repo_full_name": "jonathanmuller/NoModem",
+      "stars": 11134,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C"
+    },
+    {
       "repo_full_name": "Joolace/T5-Jool---Black-Ops-Recomp",
       "stars": 77,
       "captured_at": "2026-12-13T00:00:00.000Z",
@@ -7757,6 +8219,12 @@
       "stars": 16,
       "captured_at": "2026-12-05T00:00:00.000Z",
       "language": "Rust"
+    },
+    {
+      "repo_full_name": "jrfonseca/drmingw",
+      "stars": 315,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
     },
     {
       "repo_full_name": "jring-o/lettuce-compute",
@@ -7906,6 +8374,12 @@
       "repo_full_name": "JuliusBrussee/caveman",
       "stars": 128345,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
+      "repo_full_name": "JuliusBrussee/caveman",
+      "stars": 128536,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Go"
     },
     {
@@ -8083,6 +8557,12 @@
       "language": "Go"
     },
     {
+      "repo_full_name": "keploy/keploy",
+      "stars": 20483,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
       "repo_full_name": "kerrizor/keela",
       "stars": 27,
       "captured_at": "2026-12-15T00:00:00.000Z",
@@ -8213,6 +8693,12 @@
       "stars": 15,
       "captured_at": "2026-12-17T00:00:00.000Z",
       "language": "Rust"
+    },
+    {
+      "repo_full_name": "KingsleyAsher/Personal-Knowledge-Base",
+      "stars": 16,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
     },
     {
       "repo_full_name": "kinotic-ai/kinotic",
@@ -8419,6 +8905,12 @@
       "language": "C++"
     },
     {
+      "repo_full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "stars": 8359,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
+    },
+    {
       "repo_full_name": "KSaifStack/SearchTern-Listings",
       "stars": 34,
       "captured_at": "2026-12-22T00:00:00.000Z",
@@ -8434,6 +8926,12 @@
       "repo_full_name": "kukuvm/kuku-remote",
       "stars": 440,
       "captured_at": "2026-12-14T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
+      "repo_full_name": "kukuvm/kuku-remote",
+      "stars": 1746,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Rust"
     },
     {
@@ -8683,6 +9181,12 @@
       "language": "C#"
     },
     {
+      "repo_full_name": "lean-cn-law/lean-cn-law",
+      "stars": 320,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Lean"
+    },
+    {
       "repo_full_name": "leapkit/core",
       "stars": 12,
       "captured_at": "2026-12-15T00:00:00.000Z",
@@ -8785,9 +9289,21 @@
       "language": "Go"
     },
     {
+      "repo_full_name": "Lee-xeo/Claude-Cage",
+      "stars": 12517,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
       "repo_full_name": "Leechuihui/FreeHarbor",
       "stars": 17,
       "captured_at": "2026-12-20T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
+      "repo_full_name": "Leechuihui/FreeHarbor",
+      "stars": 19,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "JavaScript"
     },
     {
@@ -9047,6 +9563,12 @@
       "stars": 43,
       "captured_at": "2026-12-08T00:00:00.000Z",
       "language": "C#"
+    },
+    {
+      "repo_full_name": "luxa-network/Scan-Explorer",
+      "stars": 39,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
     },
     {
       "repo_full_name": "lvlvllvlvllvlvl/oozextract",
@@ -9313,6 +9835,12 @@
       "language": "C#"
     },
     {
+      "repo_full_name": "masterking32/WoWSimpleRegistration",
+      "stars": 363,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "PHP"
+    },
+    {
       "repo_full_name": "mastodon/mastodon",
       "stars": 50694,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -9341,6 +9869,12 @@
       "stars": 50717,
       "captured_at": "2026-12-18T00:00:00.000Z",
       "language": "Ruby"
+    },
+    {
+      "repo_full_name": "matengo/NetWasm.UI",
+      "stars": 218,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C#"
     },
     {
       "repo_full_name": "mateusseiboth/android_device_pc_x86_64",
@@ -9721,6 +10255,12 @@
       "language": "TypeScript"
     },
     {
+      "repo_full_name": "milind-soni/OpenMausBot",
+      "stars": 33226,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "Minireel/HGhub",
       "stars": 12556,
       "captured_at": "2026-12-01T00:00:00.000Z",
@@ -9850,6 +10390,12 @@
       "repo_full_name": "mksglu/context-mode",
       "stars": 44034,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
+      "repo_full_name": "mksglu/context-mode",
+      "stars": 44240,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "JavaScript"
     },
     {
@@ -10069,6 +10615,12 @@
       "language": "TypeScript"
     },
     {
+      "repo_full_name": "morluto/rea",
+      "stars": 509391,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "MorpheApp/morphe-patches",
       "stars": 5418,
       "captured_at": "2026-12-05T00:00:00.000Z",
@@ -10111,9 +10663,21 @@
       "language": "Go"
     },
     {
+      "repo_full_name": "mschneider82/vicockpit",
+      "stars": 36,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
       "repo_full_name": "msmt2018/ZeroStudio",
       "stars": 56,
       "captured_at": "2026-12-19T00:00:00.000Z",
+      "language": "Java"
+    },
+    {
+      "repo_full_name": "msmt2018/ZeroStudio",
+      "stars": 56,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Java"
     },
     {
@@ -10121,6 +10685,12 @@
       "stars": 25,
       "captured_at": "2026-12-21T00:00:00.000Z",
       "language": "PHP"
+    },
+    {
+      "repo_full_name": "mtvtopcom/quizgate-tv",
+      "stars": 28,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Java"
     },
     {
       "repo_full_name": "Mubarrat/WinAnd",
@@ -10333,6 +10903,12 @@
       "language": "C++"
     },
     {
+      "repo_full_name": "mxhm11cr/WSM",
+      "stars": 8395,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
+    },
+    {
       "repo_full_name": "MySpeedPuzzling/myspeedpuzzling.com",
       "stars": 21,
       "captured_at": "2026-12-09T00:00:00.000Z",
@@ -10426,6 +11002,12 @@
       "repo_full_name": "NakileSolutions/Steno",
       "stars": 11,
       "captured_at": "2026-12-05T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
+      "repo_full_name": "Nanda070/phoecord",
+      "stars": 85,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Rust"
     },
     {
@@ -10645,6 +11227,12 @@
       "language": "TypeScript"
     },
     {
+      "repo_full_name": "nexu-io/opentv",
+      "stars": 2410,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "nfse-nacional/nfse-php",
       "stars": 211,
       "captured_at": "2026-12-10T00:00:00.000Z",
@@ -10789,6 +11377,12 @@
       "language": "C++"
     },
     {
+      "repo_full_name": "Niko1221/Strata",
+      "stars": 68592,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
+    },
+    {
       "repo_full_name": "niku/xlsxrb",
       "stars": 9,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -10852,6 +11446,12 @@
       "repo_full_name": "Nortea575/SkinManager",
       "stars": 22,
       "captured_at": "2026-12-16T00:00:00.000Z",
+      "language": "C#"
+    },
+    {
+      "repo_full_name": "NosCoreIO/NosCore",
+      "stars": 169,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "C#"
     },
     {
@@ -10999,6 +11599,12 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "NousResearch/hermes-agent",
+      "stars": 275858,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "Nox-HQ/nox",
       "stars": 12,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -11032,6 +11638,12 @@
       "repo_full_name": "nuuuwan/lk_irrigation",
       "stars": 24,
       "captured_at": "2026-12-04T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
+      "repo_full_name": "nuuuwan/lk_irrigation",
+      "stars": 24,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Python"
     },
     {
@@ -11503,6 +12115,12 @@
       "language": "TypeScript"
     },
     {
+      "repo_full_name": "openbot-hub/openbot",
+      "stars": 19120,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "openclaw/docs",
       "stars": 78,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -11591,6 +12209,12 @@
       "stars": 5701,
       "captured_at": "2026-12-16T00:00:00.000Z",
       "language": "PHP"
+    },
+    {
+      "repo_full_name": "OpenHands/OpenHands",
+      "stars": 96255,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
     },
     {
       "repo_full_name": "openidumber/tailwind-shadcn-kit",
@@ -12247,6 +12871,12 @@
       "language": "TypeScript"
     },
     {
+      "repo_full_name": "pingdotgg/t3code",
+      "stars": 110267,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "piomin/ai-software-factory-showcase",
       "stars": 14,
       "captured_at": "2026-12-06T00:00:00.000Z",
@@ -12667,6 +13297,12 @@
       "language": "C++"
     },
     {
+      "repo_full_name": "QL-Win/QuickLook",
+      "stars": 26469,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C#"
+    },
+    {
       "repo_full_name": "qtdmm/QtDMM",
       "stars": 29,
       "captured_at": "2026-12-21T00:00:00.000Z",
@@ -12718,6 +13354,12 @@
       "repo_full_name": "QwenLM/qwen-code",
       "stars": 31454,
       "captured_at": "2026-12-18T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
+      "repo_full_name": "qybaihe/bla",
+      "stars": 9205,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "TypeScript"
     },
     {
@@ -12790,6 +13432,12 @@
       "repo_full_name": "randomwalkhan/Short-Term-Reversal-Strategy",
       "stars": 259,
       "captured_at": "2026-12-16T00:00:00.000Z",
+      "language": "Jupyter Notebook"
+    },
+    {
+      "repo_full_name": "randomwalkhan/Short-Term-Reversal-Strategy",
+      "stars": 258,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Jupyter Notebook"
     },
     {
@@ -12917,6 +13565,12 @@
       "stars": 23592,
       "captured_at": "2026-12-21T00:00:00.000Z",
       "language": "TypeScript"
+    },
+    {
+      "repo_full_name": "reprise-project/reprise-desktop",
+      "stars": 15,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
     },
     {
       "repo_full_name": "Reukix/Reloc",
@@ -13165,10 +13819,22 @@
       "language": "PHP"
     },
     {
+      "repo_full_name": "roznet/connectstats_server",
+      "stars": 14,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "PHP"
+    },
+    {
       "repo_full_name": "rrrrrrzy/fm-geometry",
       "stars": 23,
       "captured_at": "2026-12-04T00:00:00.000Z",
       "language": "Python"
+    },
+    {
+      "repo_full_name": "rubima/magazine.rubyist.net",
+      "stars": 18,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Ruby"
     },
     {
       "repo_full_name": "ruby-grape/grape",
@@ -13313,6 +13979,18 @@
       "stars": 7625,
       "captured_at": "2026-12-23T00:00:00.000Z",
       "language": "JavaScript"
+    },
+    {
+      "repo_full_name": "saadkamal/opensky",
+      "stars": 7982,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
+      "repo_full_name": "sabre-io/uri",
+      "stars": 297,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "PHP"
     },
     {
       "repo_full_name": "saeki-mototsune/CyberTrain",
@@ -13873,6 +14551,12 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "smlayero/Trialoom",
+      "stars": 17,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "SmonSE/GhostBLE",
       "stars": 43,
       "captured_at": "2026-12-19T00:00:00.000Z",
@@ -13913,6 +14597,12 @@
       "stars": 33,
       "captured_at": "2026-12-19T00:00:00.000Z",
       "language": "Kotlin"
+    },
+    {
+      "repo_full_name": "solarhell/hot-search-crawler",
+      "stars": 13,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Go"
     },
     {
       "repo_full_name": "solidtime-io/solidtime",
@@ -13993,6 +14683,12 @@
       "language": "C++"
     },
     {
+      "repo_full_name": "sous-chefs/chef-splunk",
+      "stars": 75,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Ruby"
+    },
+    {
       "repo_full_name": "space-wizards/space-station-14",
       "stars": 3922,
       "captured_at": "2026-12-04T00:00:00.000Z",
@@ -14032,6 +14728,12 @@
       "repo_full_name": "spatie/laravel-settings",
       "stars": 1521,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "PHP"
+    },
+    {
+      "repo_full_name": "spatie/laravel-settings",
+      "stars": 1521,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "PHP"
     },
     {
@@ -14284,6 +14986,12 @@
       "repo_full_name": "stablyai/orca",
       "stars": 206506,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
+      "repo_full_name": "stablyai/orca",
+      "stars": 209503,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "TypeScript"
     },
     {
@@ -14629,6 +15337,12 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "storytold/craft-anything",
+      "stars": 55500,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
       "repo_full_name": "storytold/pdfcraft",
       "stars": 23377,
       "captured_at": "2026-12-15T00:00:00.000Z",
@@ -14869,6 +15583,12 @@
       "language": "Java"
     },
     {
+      "repo_full_name": "swombat/souls-house",
+      "stars": 50,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Ruby"
+    },
+    {
       "repo_full_name": "symbiote/silverstripe-grouped-cms-menu",
       "stars": 36,
       "captured_at": "2026-12-15T00:00:00.000Z",
@@ -14903,6 +15623,12 @@
       "stars": 2173,
       "captured_at": "2026-12-14T00:00:00.000Z",
       "language": "Ruby"
+    },
+    {
+      "repo_full_name": "SZK01010101010101/tesla-rootssh",
+      "stars": 66,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C#"
     },
     {
       "repo_full_name": "szluyu99/gin-vue-blog",
@@ -15037,6 +15763,12 @@
       "language": "PHP"
     },
     {
+      "repo_full_name": "tashfeenahmed/freellmapi",
+      "stars": 68519,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "taskade/mcp",
       "stars": 171,
       "captured_at": "2026-12-05T00:00:00.000Z",
@@ -15059,6 +15791,12 @@
       "stars": 23,
       "captured_at": "2026-12-12T00:00:00.000Z",
       "language": "JavaScript"
+    },
+    {
+      "repo_full_name": "TeamFossilsArcheology/FossilsArcheologyRevival",
+      "stars": 27,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Java"
     },
     {
       "repo_full_name": "techhaha/mpay",
@@ -15157,6 +15895,12 @@
       "language": null
     },
     {
+      "repo_full_name": "the-shop/mitnc",
+      "stars": 23802,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": null
+    },
+    {
       "repo_full_name": "thednp/svg-path-commander",
       "stars": 309,
       "captured_at": "2026-12-21T00:00:00.000Z",
@@ -15233,6 +15977,12 @@
       "stars": 69,
       "captured_at": "2026-12-18T00:00:00.000Z",
       "language": "PHP"
+    },
+    {
+      "repo_full_name": "thomasgalliker/Plugin.FirebasePushNotifications",
+      "stars": 121,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C#"
     },
     {
       "repo_full_name": "thomhurst/Respire",
@@ -15340,6 +16090,12 @@
       "repo_full_name": "tiann/iDroid",
       "stars": 19444,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "C++"
+    },
+    {
+      "repo_full_name": "tiann/iDroid",
+      "stars": 20316,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "C++"
     },
     {
@@ -15592,6 +16348,12 @@
       "repo_full_name": "tt-a1i/archify",
       "stars": 113521,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "JavaScript"
+    },
+    {
+      "repo_full_name": "tt-a1i/archify",
+      "stars": 113805,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "JavaScript"
     },
     {
@@ -16087,6 +16849,12 @@
       "language": "TypeScript"
     },
     {
+      "repo_full_name": "Vincentwei1021/video-shotcraft",
+      "stars": 28741,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "vippsas/vipps-magento",
       "stars": 10,
       "captured_at": "2026-12-07T00:00:00.000Z",
@@ -16189,6 +16957,12 @@
       "language": "Java"
     },
     {
+      "repo_full_name": "voidmind-io/voidllm",
+      "stars": 152,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
       "repo_full_name": "voku/portable-ascii",
       "stars": 579,
       "captured_at": "2026-12-17T00:00:00.000Z",
@@ -16223,6 +16997,12 @@
       "stars": 26,
       "captured_at": "2026-12-10T00:00:00.000Z",
       "language": null
+    },
+    {
+      "repo_full_name": "wagnerks/stelfar",
+      "stars": 18,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "C++"
     },
     {
       "repo_full_name": "walidboulanouar/freefall",
@@ -16276,6 +17056,12 @@
       "repo_full_name": "walidboulanouar/freefall",
       "stars": 40914,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
+      "repo_full_name": "walidboulanouar/freefall",
+      "stars": 42169,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Python"
     },
     {
@@ -16390,6 +17176,12 @@
       "repo_full_name": "we-promise/sure",
       "stars": 19693,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "Ruby"
+    },
+    {
+      "repo_full_name": "we-promise/sure",
+      "stars": 19702,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Ruby"
     },
     {
@@ -16735,6 +17527,12 @@
       "language": "Rust"
     },
     {
+      "repo_full_name": "wrong-nebula/sculta",
+      "stars": 37179,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Rust"
+    },
+    {
       "repo_full_name": "X-I-Y-A-G/character-material-bridge-blender",
       "stars": 71,
       "captured_at": "2026-12-12T00:00:00.000Z",
@@ -16951,6 +17749,12 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "yeongseon/azure-functions-logging-python",
+      "stars": 16,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Python"
+    },
+    {
       "repo_full_name": "Yesid-Robayo/HKMultiplayerMOD",
       "stars": 16,
       "captured_at": "2026-12-10T00:00:00.000Z",
@@ -17080,6 +17884,12 @@
       "repo_full_name": "yetone/magpie",
       "stars": 51519,
       "captured_at": "2026-12-23T00:00:00.000Z",
+      "language": "Go"
+    },
+    {
+      "repo_full_name": "yetone/magpie",
+      "stars": 51831,
+      "captured_at": "2026-12-24T00:00:00.000Z",
       "language": "Go"
     },
     {
@@ -17563,6 +18373,12 @@
       "language": "Python"
     },
     {
+      "repo_full_name": "zinhan666/LoonRadar",
+      "stars": 20,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "TypeScript"
+    },
+    {
       "repo_full_name": "zinnia668/blox-fruits-script",
       "stars": 95,
       "captured_at": "2026-12-08T00:00:00.000Z",
@@ -17591,6 +18407,12 @@
       "stars": 7483,
       "captured_at": "2026-12-08T00:00:00.000Z",
       "language": "Rust"
+    },
+    {
+      "repo_full_name": "ZSvirt/zsvirt",
+      "stars": 2362,
+      "captured_at": "2026-12-24T00:00:00.000Z",
+      "language": "Java"
     },
     {
       "repo_full_name": "zynthian/zynthian-webconf",
